@@ -1,0 +1,5 @@
+__pycache__/
+*.bak
+*.tmp
+bank_data.json
+.DS_Store
